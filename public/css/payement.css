@@ -1,0 +1,215 @@
+body {
+    font-family: "Inter", sans-serif;
+}
+
+.checkout-left {
+    background: #fff;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+     width: 800px;
+     margin-top: 40px ;
+     margin-left: 50px;
+     
+}
+
+.checkout-title {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.payment-methods {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.payment-methods img {
+    height: 38px;
+    padding: 8px 14px;
+    background: #f4f6ff;
+    border-radius: 10px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 500;
+    margin-bottom: 6px;
+    display: block;
+}
+
+input, .stripe-input {
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    margin-bottom: 22px;
+    background: #fafbff;
+}
+
+input:focus, .stripe-input.StripeElement--focus {
+    outline: none;
+    border-color: #6a8dff;
+    box-shadow: 0 0 0 3px rgba(106, 141, 255, 0.15);
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+button {
+    margin-top: 20px;
+    width: 100%;
+    padding: 16px;
+    border-radius: 14px;
+    border: none;
+    background: linear-gradient(90deg, #8f7bff, #6a8dff);
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.95;
+    transform: translateY(-1px);
+}
+
+
+/* recap */
+/* .all{
+    display: flex;
+    gap: 20px;
+    
+}
+.recap{
+    background: #fff;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
+     width: 600px;
+     margin-top: 40px ;
+}
+.count-items{
+    display: flex;
+    
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    font-size: 20px;
+    cursor: pointer;
+    opacity: 0.6;
+    transition: 0.2s;
+    color: red;
+    margin-left: 250px;
+}
+.delete-btn:hover {
+    opacity: 1;
+} */
+
+
+
+/* RIGHT RECAP CARD */
+
+ .all{
+    display: flex;
+    gap: 20px;
+    
+}
+.recap-card {
+    background: #fff;
+    border-radius: 18px;
+    padding: 24px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.07);
+    height: fit-content;
+     width: 600px;
+     margin-top: 40px ;
+}
+
+/* HEADER */
+.recap-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.recap-header h3 {
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.recap-header h3 span {
+    font-size: 13px;
+    color: #777;
+}
+
+.remove-all {
+    font-size: 12px;
+    color: #ff4d4f;
+    text-decoration: none;
+}
+
+/* ITEM */
+.recap-item {
+    display: flex;
+    align-items: center;
+    background: #f7f9ff;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 14px;
+}
+
+.recap-item img {
+    width: 60px;
+    height: 70px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.recap-info {
+    flex: 1;
+    margin-left: 12px;
+}
+
+.recap-info .title {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.recap-info span {
+    display: block;
+    font-size: 12px;
+    color: #777;
+}
+
+.recap-price {
+    font-size: 14px;
+    font-weight: 600;
+    color: #4f5fff;
+}
+
+/* SUMMARY */
+.recap-summary {
+    margin-top: 20px;
+    border-top: 1px solid #eee;
+    padding-top: 16px;
+}
+
+.recap-summary div {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.recap-summary .total {
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}

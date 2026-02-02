@@ -1,0 +1,282 @@
+.navbar-custom {
+    background: #fff;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 40px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-left a {
+    color: grey;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: black !important;
+    font-style: italic;
+}
+
+.categories {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.categories-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    padding: 8px 12px;
+    color:grey;
+}
+
+ .categories svg {
+    transition: transform 0.3s ease;
+} 
+
+.categories.open svg {
+    transform: rotate(180deg);
+}
+
+.liste-categories {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    padding: 10px 0;
+    display: none;
+    flex-direction: column;
+    width: 180px;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    z-index: 20;
+}
+
+.liste-categories a {
+    padding: 8px 15px;
+    display: block;
+    text-decoration: none;
+    color: #333;
+}
+
+.liste-categories a:hover {
+    background: #eee;
+}
+
+.categories.open .liste-categories {
+    display: flex;
+}
+
+
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.search-box {
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.search-box input {
+    border: none;
+    padding: 6px 10px;
+    outline: none;
+}
+
+.search-box button {
+    border: none;
+    background: transparent;
+    padding: 6px 10px;
+}
+
+
+.icon-btn {
+    position: relative;
+    color: black;
+    font-size: 20px;
+}
+
+.icon-btn span {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+    background: red;
+    color: white;
+    padding: 3px 6px;
+    border-radius: 50%;
+    font-size: 10px;
+}
+
+
+.btn-login {
+    background: #5A39C9;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+.nav-user {
+    position: relative;
+}
+
+.user-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.user-lettre {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #F5E2FF;
+    color: #5A39C9;
+    font-weight: 700;
+    font-size: 16px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+
+.user-icon svg{
+    color: #666; 
+    font-size: 14px;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: 45px;
+    right: 0;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 8px 0;
+    width: 160px;
+    display: none;
+    flex-direction: column;
+}
+
+.dropdown-menu a {
+    padding: 10px 16px;
+    display: block;
+    color: #333;
+    text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+    background: #F0E6FF;
+}
+
+
+
+
+
+
+
+
+.footer {
+  background: #fff; 
+  padding: 3rem 1rem 1rem;
+  margin-top: 3rem;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  color: #5A39C9;
+  margin-bottom: 1rem;
+}
+
+.footer-section p {
+  color: black;
+  margin-bottom: 0.8rem;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 0.6rem;
+}
+
+.footer-section ul li a {
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+}
+
+.footer-section ul li a:hover {
+  color: blue;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+}
+
+.social-icons a {
+  font-size: 1.4rem;
+  color: black;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: blue;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #555;
+  margin-top: 2rem;
+  padding-top: 1rem;
+  color: black;
+  font-size: 0.9rem;
+}

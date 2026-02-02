@@ -1,0 +1,67 @@
+        body {
+            background: #EBEBEB;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .register-card {
+            background: #ffffff;
+            width: 1100px;
+            height:750px;
+            margin-top:30px;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+            display: flex;
+        }
+
+        .left-register {
+            width: 50%;
+            background: url('https://i.etsystatic.com/28476617/r/il/2ee056/2982031636/il_570xN.2982031636_f9a3.jpg')
+                center/cover no-repeat; 
+        }
+
+        .right-register {
+            width: 60%;
+            
+            padding: 50px;
+        }
+
+        .right-register h1 {
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 25px;
+        }
+
+        .form-control {
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        .btn-register {
+            width: 100%;
+            padding: 12px;
+            border-radius: 10px;
+            background: #4c6ef5;
+            color: white;
+            font-weight: bold;
+            border: none;
+        }
+
+        .btn-register:hover {
+            background: #3b5bdb;
+        }
+
+        .login-link {
+            text-decoration: none;
+            font-weight: bold;
+            color: #4c6ef5;
+        }
+
+        .login-link:hover {
+            text-decoration: underline;
+        }
+
+   
