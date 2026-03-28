@@ -1,45 +1,6 @@
  body{
     background-color: #ffffff;
 }
-
-/* .hero{
-    width: 100%;
-    height: 450px;
-    display: flex;
-    align-items: center;
-    gap: 120px;
-    background: linear-gradient(90deg, rgba(90,57,201,0.08), transparent);
-    overflow: hidden;
-}
-
-.hero-content{
-    padding-left: 60px;
-    z-index: 2;
-}
-
-.hero-content h1{
-    font-size: 42px;
-    font-weight: 800;
-    color: #1a1a1a;
-    line-height: 1.2;
-}
-
-.hero-content h1:last-child{
-    color: #5A39C9;
-}
-
-.hero-image{
-    position: relative;
-}
-
-.hero-image img{
-    height: 550px;
-    width: 910px;
-    border-radius: 0 0 0 80px;
-} */
-
-
-
 .hero{
     width: 100%;
     height: 450px;
@@ -226,3 +187,72 @@
 
 
 
+
+
+
+
+
+/* ============================= */
+/* RESPONSIVE SEULEMENT MOBILE */
+/* ============================= */
+
+/* Tablette */
+@media (max-width: 992px) {
+
+    .hero{
+        padding: 0 30px;
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image{
+        position: static;
+        margin-top: 20px;
+    }
+
+    .hero-image img{
+        width: 100%;
+        height: auto;
+    }
+
+    .produits-filter{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 0 30px;
+    }
+
+    .all-liste{
+        justify-content: center;
+        margin-left: 0;
+        padding: 0 20px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .hero-content h1{
+        font-size: 28px;
+    }
+
+    .filterC{
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .filterCategories{
+        width: 100%;
+    }
+
+    .liste{
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .img-list img{
+        height: 200px;
+    }
+
+}

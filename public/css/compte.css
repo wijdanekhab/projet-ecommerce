@@ -159,3 +159,128 @@ body {
 
 
 
+
+/* ============================= */
+/* ======= RESPONSIVE ========== */
+/* ============================= */
+
+
+/* ===== Grand écran ( >1400px ) ===== */
+@media (min-width: 1400px) {
+    .all-info {
+        justify-content: center;
+    }
+
+    .profile {
+        width: 420px;
+    }
+
+    .personal-info {
+        width: 900px;
+    }
+}
+
+
+/* ===== Laptop ( max 1200px ) ===== */
+@media (max-width: 1200px) {
+
+    .all-info {
+        gap: 30px;
+    }
+
+    .profile {
+        width: 350px;
+        margin-left: 20px;
+    }
+
+    .profile img {
+        width: 100%;
+        height: auto;
+    }
+
+    .personal-info {
+        width: 600px;
+    }
+
+    .personal-info button {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+
+/* ===== Tablette ( max 992px ) ===== */
+@media (max-width: 992px) {
+
+    .all-info {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+    }
+
+    .profile {
+        width: 90%;
+        margin-left: 0;
+    }
+
+    .profile img {
+        width: 100%;
+        height: auto;
+    }
+
+    .personal-info {
+        width: 90%;
+        padding: 25px;
+    }
+
+    .personal-info button {
+        width: 100%;
+        margin-left: 0;
+    }
+}
+
+
+/* ===== Mobile ( max 576px ) ===== */
+@media (max-width: 576px) {
+
+    .profile {
+        padding: 20px;
+    }
+
+    .profile img {
+        border-radius: 20px;
+    }
+
+    .profile-actions {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .modif-profile,
+    .profile-actions button {
+        width: 100%;
+        text-align: center;
+    }
+
+    .inlogdec {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    .personal-info {
+        padding: 20px;
+    }
+
+    .personal-info h5 {
+        font-size: 20px;
+    }
+
+    .personal-info input {
+        padding: 10px;
+    }
+
+    .personal-info button {
+        width: 100%;
+        font-size: 15px;
+    }
+}

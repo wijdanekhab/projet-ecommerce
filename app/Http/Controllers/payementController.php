@@ -20,15 +20,18 @@ class payementController extends Controller
         ->where('paniers.user_id',Auth::id())
         ->sum('produits.prix');
 
-        return view('payement',['paniers'=>$paniers, 'total'=>$total]);
+        $items = DB::table('paniers')
+        ->where('paniers.user_id',Auth::id())->count();
+
+        return view('payement',['paniers'=>$paniers, 'total'=>$total ,'items'=>$items]);
     }
 
 
-    public function suprimer($id){
-        $paniers=DB::table('paniers')->where('id',$id)
-                                    ->where('user_id',Auth::id())
-                                    ->delete();
-        return back()->with('success', 'retirer aux panier !');
+    public function suprimerAll(){
+        $paniers =DB::table('paniers')->where('user_id',Auth::id())->delete();
+        return back()->with('success','les produits sont suprimer !!');
     }
+
+   
     
 }

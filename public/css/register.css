@@ -65,3 +65,95 @@
         }
 
    
+
+
+
+        /* ========================= */
+/* ===== RESPONSIVE ======== */
+/* ========================= */
+
+
+/* ===== Laptop (≤ 1200px) ===== */
+@media (max-width: 1200px) {
+
+    .register-card {
+        width: 95%;
+        height: auto;
+    }
+
+    .left-register {
+        width: 50%;
+    }
+
+    .right-register {
+        width: 50%;
+        padding: 40px;
+    }
+}
+
+
+/* ===== Tablette (≤ 992px) ===== */
+@media (max-width: 992px) {
+
+    body {
+        padding: 20px;
+        align-items: flex-start;
+    }
+
+    .register-card {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+    }
+
+    .left-register {
+        width: 100%;
+        height: 250px;
+    }
+
+    .right-register {
+        width: 100%;
+        padding: 35px;
+    }
+}
+
+
+/* ===== Mobile (≤ 576px) ===== */
+@media (max-width: 576px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .register-card {
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .left-register {
+        height: 180px;
+    }
+
+    .right-register {
+        padding: 25px;
+    }
+
+    .right-register h1 {
+        font-size: 22px;
+    }
+
+    .form-control,
+    .form-select {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .btn-register {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .login-link {
+        font-size: 14px;
+    }
+}

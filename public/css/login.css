@@ -66,3 +66,99 @@
         .register-link:hover {
             text-decoration: underline;
         }
+
+
+
+
+        /* ========================= */
+/* ===== RESPONSIVE ======== */
+/* ========================= */
+
+
+/* ===== Laptop (≤ 1200px) ===== */
+@media (max-width: 1200px) {
+
+    .login-card {
+        width: 95%;
+        height: auto;
+    }
+
+    .login-left {
+        width: 50%;
+    }
+
+    .login-right {
+        width: 50%;
+        padding: 40px;
+    }
+}
+
+
+/* ===== Tablette (≤ 992px) ===== */
+@media (max-width: 992px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .login-card {
+        flex-direction: column;
+        width: 100%;
+        height: auto;
+    }
+
+    .login-left {
+        width: 100%;
+        height: 250px;
+    }
+
+    .login-right {
+        width: 100%;
+        padding: 35px;
+    }
+}
+
+
+/* ===== Mobile (≤ 576px) ===== */
+@media (max-width: 576px) {
+
+    body {
+        align-items: flex-start;
+        padding: 15px;
+    }
+
+    .login-card {
+        border-radius: 12px;
+        margin-top: 20px;
+    }
+
+    .login-left {
+        height: 180px;
+    }
+
+    .login-right {
+        padding: 25px;
+    }
+
+    .login-right h2 {
+        font-size: 22px;
+    }
+
+    .login-right p {
+        font-size: 14px;
+    }
+
+    .form-control {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .btn-login {
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .register-link {
+        font-size: 14px;
+    }
+}

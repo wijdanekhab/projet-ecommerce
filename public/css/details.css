@@ -470,3 +470,130 @@ h1{
 }
 
 
+
+
+
+
+
+
+
+
+/* ============================= */
+/* RESPONSIVE DETAILS PAGE */
+/* ============================= */
+
+/* Tablette */
+@media (max-width: 992px) {
+
+    .allDetails{
+        flex-direction: column;
+        align-items: center;
+        margin-top: 30px;
+    }
+
+    .left{
+        margin-left: 0;
+    }
+
+    .gallery-image{
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .gallery{
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .image-principal{
+        width: 100%;
+        height: auto;
+    }
+
+    .right{
+        width: 90%;
+        margin-left: 0;
+        margin-top: 40px;
+    }
+
+    .price_panier{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .all_articles{
+        padding: 0 20px;
+    }
+
+    .all_articles h3{
+        margin-left: 0;
+    }
+
+    .all_articles svg{
+        margin-right: 0;
+    }
+
+    .title_comment{
+        padding: 0 20px;
+    }
+
+    .all_comment{
+        margin: 20px;
+        width: calc(100% - 40px);
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .back-title{
+        height: 80px;
+    }
+
+    h1{
+        font-size: 22px;
+        padding-top: 20px;
+    }
+
+    .image-principal{
+        width: 100%;
+    }
+
+    .gallery img{
+        width: 60px;
+        height: 60px;
+    }
+
+    .nom{
+        font-size: 22px;
+    }
+
+    .item img{
+        width: 220px;
+        height: 180px;
+    }
+
+    .card{
+        width: 280px;
+        padding: 20px;
+    }
+
+    .avatar{
+        width: 80px;
+        height: 80px;
+    }
+
+    .stars{
+        margin-top: 50px;
+        font-size: 16px;
+    }
+
+    .open-modal-btn{
+        margin-left: 20px;
+        width: calc(100% - 40px);
+    }
+
+}

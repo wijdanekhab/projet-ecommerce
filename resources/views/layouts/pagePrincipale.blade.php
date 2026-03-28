@@ -15,24 +15,33 @@
     <div class="nav-left">
         <a class="logo" href="{{ url('/') }}">MyProducts</a>
 
+        <button class="hamburger" id="hamburgerBtn">
+            <i class="fa fa-bars"></i>
+        </button>
+
+
         <a href="{{route('shop.affichage')}}">Shop</a>
-        <a href="#">Offres</a>
 
-        <!-- <div class="categories" id="categories-menu">
-            <div class="categories-btn">
-                <span>Catégories</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
-                    fill="currentColor" viewBox="0 0 16 16">
-                    <path d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"/>
-                </svg>
-          </div>
+<div class="nav-categories">
+    <button class="cat-btn" id="catBtn">
+        Catégories
+        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14"
+            fill="currentColor" viewBox="0 0 16 16">
+            <path d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"/>
+        </svg>
+    </button>
 
-            <div class="liste-categories">
-                @foreach($categories as $cat)
-                <a href="">{{ $cat->nom }}</a>
-                @endforeach
-            </div>
-</div> -->
+    <div class="dropdown-menu" id="catDropdown">
+        <a href="{{ route('product.filterCat', ['filterCat' => 2]) }}">Téléphones</a>
+        <a href="{{ route('product.filterCat', ['filterCat' => 3]) }}">PC portable</a>
+        <a href="{{ route('product.filterCat', ['filterCat' => 4]) }}">Tablette</a>
+        <a href="{{ route('product.filterCat', ['filterCat' => 7]) }}">Casques</a>
+        <a href="{{ route('product.filterCat', ['filterCat' => 6]) }}">Clavier</a>
+        <a href="{{ route('product.filterCat', ['filterCat' => 5]) }}">Souris</a>
+    </div>
+</div>
+
+
 
 
         <a href="{{route('contact.index')}}">Contact Us</a>
@@ -44,12 +53,12 @@
             <input type="search" name="q" placeholder="Search...">
             <button type="submit"><i class="fa fa-search"></i></button>
         </form>
-      @auth
+      <!-- @auth -->
         <a href="{{route('panier.index')}}" class="icon-btn">
             <i class="fa-solid fa-cart-shopping"></i>
             <span>{{$countPaniers}}</span>
         </a>
-      @endauth
+      <!-- @endauth -->
 
         @auth
         <div class="nav-user">
@@ -148,6 +157,21 @@ document.addEventListener('click', (e) => {
 });
 
 </script>
+<script>
+const catBtn = document.getElementById('catBtn');
+const catDropdown = document.getElementById('catDropdown');
+
+catBtn.addEventListener('click', () => {
+    catBtn.parentElement.classList.toggle('open');
+});
+
+document.addEventListener('click', (e) => {
+    if (!catBtn.parentElement.contains(e.target)) {
+        catBtn.parentElement.classList.remove('open');
+    }
+});
+</script>
+
      <section>
         @yield('content')
     </section>
@@ -166,7 +190,6 @@ document.addEventListener('click', (e) => {
       <ul>
         <li><a href="/">home</a></li>
         <li><a href="/shop">shop</a></li>
-        <li><a href="/offres">Offres</a></li>
         <li><a href="/contact">Contact Us</a></li>
       </ul>
     </div>
@@ -196,5 +219,16 @@ document.addEventListener('click', (e) => {
     <p>&copy; 2025 MyProducts — Tous droits réservés.</p>
   </div>
 </footer>
+
+
+<script>
+const hamburger = document.getElementById("hamburgerBtn");
+const navbar = document.querySelector(".navbar-custom");
+
+hamburger.addEventListener("click", () => {
+    navbar.classList.toggle("nav-open");
+});
+</script>
+
 </body>
 </html>

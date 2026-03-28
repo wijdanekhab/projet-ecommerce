@@ -78,39 +78,6 @@ button:hover {
 }
 
 
-/* recap */
-/* .all{
-    display: flex;
-    gap: 20px;
-    
-}
-.recap{
-    background: #fff;
-    padding: 40px;
-    border-radius: 22px;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.08);
-     width: 600px;
-     margin-top: 40px ;
-}
-.count-items{
-    display: flex;
-    
-}
-
-.delete-btn {
-    background: none;
-    border: none;
-    font-size: 20px;
-    cursor: pointer;
-    opacity: 0.6;
-    transition: 0.2s;
-    color: red;
-    margin-left: 250px;
-}
-.delete-btn:hover {
-    opacity: 1;
-} */
-
 
 
 /* RIGHT RECAP CARD */
@@ -152,6 +119,7 @@ button:hover {
     font-size: 12px;
     color: #ff4d4f;
     text-decoration: none;
+    background: white;
 }
 
 /* ITEM */
@@ -212,4 +180,69 @@ button:hover {
     margin-top: 10px;
     font-size: 16px;
     font-weight: 600;
+}
+
+
+
+
+
+
+
+
+
+/* ============================= */
+/* RESPONSIVE PAYEMENT */
+/* ============================= */
+
+/* Tablette */
+@media (max-width: 992px) {
+
+    .all{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .checkout-left{
+        width: 90%;
+        margin-left: 0;
+    }
+
+    .recap-card{
+        width: 90%;
+    }
+
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+
+    .checkout-left{
+        padding: 25px;
+    }
+
+    .row{
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .payment-methods{
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .payment-methods img{
+        height: 30px;
+    }
+
+    .recap-item{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .recap-price{
+        align-self: flex-end;
+    }
+
 }

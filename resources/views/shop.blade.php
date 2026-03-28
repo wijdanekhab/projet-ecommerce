@@ -61,6 +61,8 @@
                     @endauth
                     <div class="img-list">
                         <img src="{{ asset('storage/photos/'.$prod->image) }}"  alt="Image du produit">
+                        		<!-- <img src="{{ asset('storage/photos/'.$prod->image) }}" alt="Image du produit"> -->
+
                     </div>
                     <div class="titre-liste">
                         <h5>{{ $prod->nom }}</h5>

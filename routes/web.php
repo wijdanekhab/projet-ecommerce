@@ -16,15 +16,18 @@ use Illuminate\Http\Request;
 
 Route::get('/',[ProductController::class,'index']);
 
-Route::get('/panier',[PanierController::class,'index'])->name('panier.index')->middleware('auth');
+ Route::get('/panier',[PanierController::class,'index'])->name('panier.index');
+
 Route::post('/panier/ajouter/{id}',[PanierController::class,'ajouter'])->name('panier.ajouter');
 Route::post('/panier/suprimer/{id}',[PanierController::class,'suprimer'])->name('panier.suprimer');
 Route::post('/panier/increment/{id}',[PanierController::class,'increment'])->name('panier.increment');
 Route::post('/panier/decrement/{id}',[PanierController::class,'decrement'])->name('panier.decrement');
 
-Route::get('/search',[ProductController::class,'search'])->name('product.search');
 
-Route::get('/details/{id}',[ProductController::class,'show'])->name('details')->middleware('auth');
+Route::get('/search',[ProductController::class,'search'])->name('product.search');
+Route::get('/details/{id}',[ProductController::class,'show'])->name('details');
+Route::get('/filterCat',[ProductController::class,'filterCat'])->name('product.filterCat');
+
 
 
  Route::post('/details/increment/{id}', [DetailsController::class, 'increment'])->name('detail.increment');
@@ -80,9 +83,8 @@ Route::get('/payment/success', function () {
 
 
 
-Route::get('/payement',[payementController::class,'index'])->name('payement.index');
-Route::post('/payement/suprimer/{id}',[PanierController::class,'suprimer'])->name('payement.suprimer');
-
+Route::get('/payement',[payementController::class,'index'])->name('payement.index')->middleware('auth');
+Route::post('/payement/suprimerAll',[payementController::class,'suprimerAll'])->name('payement.suprimerAll');
 
 
 

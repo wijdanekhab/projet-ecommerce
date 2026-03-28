@@ -9,8 +9,6 @@
         <h2 class="checkout-title">Checkout</h2>
         <div class="payment-methods">
             <img src="/images/visa.jpg" alt="Visa">
-            <!-- <img src="{{ asset('images/visa.jpg') }}"> -->
-
             <img src="/images/mastercard.webp" alt="Mastercard">
             <img src="/images/pay.png" alt="Paypal">
         </div>
@@ -39,8 +37,12 @@
 
     <div class="recap-card">
         <div class="recap-header">
-            <h3>Items <span>(2 items)</span></h3>
-            <a href="#" class="remove-all">Remove all</a>
+            <h3>Items <span>{{$items}} items</span></h3>
+             <form action="{{ route('payement.suprimerAll') }}" method="POST">
+                    @csrf
+                    <button type="submit" class="remove-all">Remove all</button>
+                </form>
+
         </div>
 
         @foreach($paniers as $prod)

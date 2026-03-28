@@ -83,6 +83,13 @@ public function show($id)
     }
 
 
-
+  public function filterCat(Request $request){
+        $filterCat=DB::table('produits');
+        if($request->filled('filterCat')){
+            $filterCat->where('categorie_id',$request->filterCat);
+        }
+        $produits=$filterCat->get();
+        return view('categories',compact('produits'));
+    }
 
 }

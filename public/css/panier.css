@@ -205,3 +205,154 @@ hr{
 }
 
 
+
+
+
+/* =====================================
+   RESPONSIVE PANIER
+===================================== */
+
+/* ===== TABLETTE (≤ 1024px) ===== */
+@media (max-width: 1024px) {
+
+    .all-cart {
+        flex-direction: column;
+        gap: 40px;
+        padding: 0 30px;
+    }
+
+    .cart,
+    .recap {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .titre-panier {
+        padding-left: 30px;
+    }
+
+    .cart-header,
+    .cart-item {
+        grid-template-columns: 40% 20% 20% 20%;
+    }
+}
+
+
+/* ===== MOBILE (≤ 768px) ===== */
+@media (max-width: 768px) {
+
+    .titre-panier {
+        font-size: 24px;
+        padding-left: 20px;
+        margin: 30px 0;
+    }
+
+    .all-cart {
+        padding: 0 15px;
+    }
+
+    /* On cache le header */
+    .cart-header {
+        display: none;
+    }
+
+    /* Chaque produit devient une carte */
+    .cart-item {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+        padding: 20px 0;
+    }
+
+    .item-info {
+        width: 100%;
+    }
+
+    .item-info img {
+        width: 70px;
+        height: 80px;
+    }
+
+    .quantity {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .price {
+        font-size: 16px;
+    }
+
+    .remove {
+        align-self: flex-end;
+    }
+
+    .recap {
+        padding: 20px;
+    }
+
+    .recap button {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+
+/* ===== PETIT MOBILE (≤ 480px) ===== */
+@media (max-width: 480px) {
+
+    .titre-panier {
+        font-size: 20px;
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .item-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .quantity {
+        gap: 8px;
+    }
+
+    .qty-btn {
+        width: 28px;
+        height: 28px;
+        font-size: 16px;
+    }
+
+    .price {
+        font-size: 15px;
+    }
+
+    .recap h5 {
+        font-size: 18px;
+    }
+
+    .promo {
+        flex-direction: column;
+    }
+
+    .promo a {
+        text-align: center;
+    }
+}
+
+
+/* ===== GRAND ÉCRAN (≥ 1400px) ===== */
+@media (min-width: 1400px) {
+
+    .all-cart {
+        max-width: 1400px;
+        margin: auto;
+    }
+
+    .cart {
+        width: 65%;
+    }
+
+    .recap {
+        width: 30%;
+    }
+}
